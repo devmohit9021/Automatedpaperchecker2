@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.expo/
+web-build/
+
+# Uploads and temporary files
+uploads/
+*.log
+debug.log
+backend/firebase_credentials.json.json
+backend/firebase_credentials.json
+
+# OS generated
+.DS_Store
+Thumbs.db
